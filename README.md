@@ -1,8 +1,18 @@
 # Fairway Fusion
 
-Fairway Fusion is a dual-camera computer vision golf launch monitor developed as a Computer Engineering capstone project at the University of Florida.
+Fairway Fusion is a dual-camera golf launch monitor prototype built for a University of Florida Computer Engineering capstone. It uses two IMX296 global-shutter cameras, a Raspberry Pi 5, OpenCV, and a Pico 2 W.
 
-The system aims to measure golf ball launch characteristics using high-speed imaging and computer vision techniques.
+## Prototype demo
+
+[![Saved frames from both cameras show a table tennis ball on the mat and then airborne after a short chip](docs/lab-evidence/2026-11-30/hands-free-chip-preview.gif)](docs/lab-evidence/2026-11-30/67a50f29-frame-replay.mp4)
+
+In the November 30 indoor test, the prototype locked onto a stationary ball in both views, captured a short chip hands-free, and saved timestamped frames for review. The preview plays those frames at a slowed rate.
+
+- [Ready screen](docs/lab-evidence/2026-11-30/hands-free-ready.png) shows the live interface with ball lock in both camera views.
+- [Hands-free chip replay (4 seconds)](docs/lab-evidence/2026-11-30/67a50f29-frame-replay.mp4) shows the ball leaving the mat. [Frame-by-frame contact sheet](docs/lab-evidence/2026-11-30/verified-chip-frames.jpg) shows tracked positions from four separate captures.
+- [Measured carry trial](docs/lab-evidence/2026-11-30/568def47-frame-replay.mp4) shows the separate calibration test. The stereo model estimated **15.4 ft** of carry for a 40 mm table tennis ball. A tape measurement to first landing was **16.5 ft**, a difference of **1.1 ft (6.7%)** in this one trial.
+
+[Calibration notes and additional captures](docs/lab-evidence/2026-11-30/README.md)
 
 ## Current status
 
