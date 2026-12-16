@@ -4,6 +4,9 @@ Fairway Fusion is a dual-camera golf launch monitor prototype built for a Univer
 
 ## Prototype demo
 
+**[Watch the 25-second prototype walkthrough](docs/lab-evidence/phone-workflow-demo.mp4).**
+The phone recording shows the dual-camera Ready view, an automatic capture, the resulting shot estimates, and the saved-frame inspector. The final view shows the session's recording history. The walkthrough is trimmed from a live lab demo and plays without audio.
+
 [![Saved frames from both cameras show a table tennis ball on the mat and then airborne after a short chip](docs/lab-evidence/2026-11-30/hands-free-chip-preview.gif)](docs/lab-evidence/2026-11-30/67a50f29-frame-replay.mp4)
 
 In the November 30 indoor test, the prototype locked onto a stationary ball in both views, captured a short chip hands-free, and saved timestamped frames for review. The preview plays those frames at a slowed rate.
